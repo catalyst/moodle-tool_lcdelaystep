@@ -15,6 +15,7 @@
 // along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
 
 $string['pluginname'] = 'Delay step';
+$string['plugindescription'] = 'This step allows to delay the next step for a given amount of time.';
 $string['privacy:metadata'] = 'The plugin does not store any personal data.';
 $string['delay'] = 'Delay.';
 $string['delay_help'] = 'The next step will be delayed for the given amount of time.';

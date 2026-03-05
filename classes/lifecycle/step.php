@@ -33,8 +33,17 @@ class step extends libbase {
         return 'tool_lcdelaystep';
     }
 
+    public function get_plugin_name()
+    {
+        return get_string('pluginname', 'tool_lcdelaystep');
+    }
+
     public function get_plugin_description() {
-        return "Delay step plugin";
+        return get_string('plugindescription', 'tool_lcdelaystep');
+    }
+
+    public function get_icon() {
+        return 'i/duration';
     }
 
     public function process_course($processid, $instanceid, $course)
